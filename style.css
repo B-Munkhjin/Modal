@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.background{
+    background-image: url(./images/badDesire.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.landing{
+    width: 300px;
+    height: 200px;
+    background-color: rgb(26, 33, 40);
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.btn{
+    top: 75%;
+    position: relative;
+    background-color: rgb(10, 10, 33);
+    color: rgb(246, 250, 253);
+    width: 90px;
+    height: 30px;
+    border-radius: 5px;
+}
+.modal{
+    width: 350px;
+    height: 250px;
+    background-color: rgb(9, 10, 24);
+    border-radius: 22px;
+    display: none;
+}
+.opener{
+    background-color: rgb(9, 10, 24);
+    color: rgb(196, 201, 206);
+    font-size: 16px;
+    border: none;
+    border-radius: 7px;
+    width: 140px;
+    height: 30px;
+    position: relative;
+    top: 27%;
+
+}
+.open{
+    display: block;
+}
+.close{
+    display: none;
+}
+.xBtn{
+    background: none;
+    font-size: 17px;
+    border: none;
+    margin-left: 80%;
+    margin-top: 5%;
+}
+.text{
+    color: rgb(159, 176, 194);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+}
